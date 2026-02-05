@@ -8,7 +8,7 @@ import { BottomNav } from '../components/BottomNav';
 import { equipment, locations, SportType } from '../data/equipment';
 
 type SortFilter = 'price' | 'available' | 'nearby' | null;
-// Search Results Page Component
+
 export function SearchResults() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();

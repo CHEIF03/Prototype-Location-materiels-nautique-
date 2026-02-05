@@ -3,7 +3,7 @@ interface FilterChipProps {
   active: boolean;
   onClick: () => void;
 }
-// Filter Chip Component
+
 export function FilterChip({ label, active, onClick }: FilterChipProps) {
   return (
     <button
